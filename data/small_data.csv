@@ -1,0 +1,32 @@
+key,value,description
+STU001,Alice,Student 1
+STU002,Bob,Student 2
+STU003,Charlie,Student 3
+STU004,David,Student 4
+STU005,Emma,Student 5
+STU006,Frank,Student 6
+STU007,Grace,Student 7
+STU008,Henry,Student 8
+STU009,Ivy,Student 9
+STU010,Jack,Student 10
+STU011,Kate,Student 11
+STU012,Liam,Student 12
+STU013,Mia,Student 13
+STU014,Noah,Student 14
+STU015,Olivia,Student 15
+STU016,Peter,Student 16
+STU017,Quinn,Student 17
+STU018,Ryan,Student 18
+STU019,Sophia,Student 19
+STU020,Tom,Student 20
+DEPT01,Computer Science,CS Department
+DEPT02,Mathematics,Math Department
+DEPT03,Physics,Physics Department
+DEPT04,Chemistry,Chem Department
+DEPT05,Biology,Bio Department
+COURSE101,Database Systems,DBMS Course
+COURSE102,Data Structures,DS Course
+COURSE103,Algorithms,Algo Course
+COURSE104,Operating Systems,OS Course
+COURSE105,Computer Networks,Network Course
+
