@@ -200,58 +200,6 @@ python -m pytest test/ -v -s
 3. **GIF动画**：将操作序列合成动画，直观展示动态过程
 4. **性能图表**：插入/查询时间、空间利用率、目录增长曲线
 
-## 代码示例
-
-### 基本使用
-
-```python
-from src.hash_index import ExtendibleHash
-
-# 创建索引（桶容量为3）
-hash_index = ExtendibleHash(bucket_size=3)
-
-# 插入记录
-hash_index.insert('key1', 'value1')
-hash_index.insert('key2', 'value2')
-
-# 查询记录
-result = hash_index.search('key1')  # 返回 'value1'
-
-# 删除记录
-hash_index.delete('key1')
-
-# 获取统计信息
-stats = hash_index.get_statistics()
-print(f"全局深度: {stats['global_depth']}")
-print(f"桶数量: {stats['num_buckets']}")
-print(f"记录总数: {stats['total_records']}")
-print(f"空间利用率: {stats['space_utilization']:.2%}")
-```
-
-### 可视化
-
-```python
-from src.visualizer import Visualizer
-
-visualizer = Visualizer(output_dir="output/images")
-
-# 生成结构图
-visualizer.draw_structure(
-    hash_index, 
-    filename="my_structure",
-    title="Current Hash Index State"
-)
-
-# 生成操作序列动画
-operations = [
-    ('insert', 'A', 1),
-    ('insert', 'B', 2),
-    ('insert', 'C', 3),
-]
-image_paths = visualizer.draw_operation_sequence(operations, bucket_size=2)
-visualizer.generate_gif(image_paths, "animation.gif")
-```
-
 ## 实验要求对应
 
 本项目满足以下实验要求：
